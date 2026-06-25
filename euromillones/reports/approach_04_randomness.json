@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-06-25T18:18:19+02:00",
+  "num_draws": 1951,
+  "nums_chi2": 52.109174782162995,
+  "nums_p_value": 0.35393162005871526,
+  "stars_chi2": 128.35776524859045,
+  "stars_p_value": 3.740374941548643e-22,
+  "ks_D": 0.023450351941008307,
+  "ks_p_value": 0.23082393883116262,
+  "entropy_numbers_bits": 5.639966040373681,
+  "entropy_stars_bits": 3.5586624669673057,
+  "max_entropy_numbers_bits": 5.643856189774724,
+  "max_entropy_stars_bits": 3.584962500721156,
+  "serial_lag": 1,
+  "serial_chi2": 0.5925394063124663,
+  "serial_p_value": 0.44143882269398155
+}

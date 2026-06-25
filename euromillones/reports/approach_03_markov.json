@@ -1,0 +1,338 @@
+{
+  "generated_at": "2026-06-25T18:04:27+02:00",
+  "num_draws": 1951,
+  "chi2_threshold": 10,
+  "num_transitions_above_threshold": 4,
+  "transitions": [
+    {
+      "From": 18,
+      "To": 33,
+      "Count": 29,
+      "Expected": 15.335725269092773,
+      "Chi2": 12.174996659467105
+    },
+    {
+      "From": 19,
+      "To": 26,
+      "Count": 39,
+      "Expected": 22.68990261404408,
+      "Chi2": 11.724125980810141
+    },
+    {
+      "From": 35,
+      "To": 34,
+      "Count": 36,
+      "Expected": 20.594566888774988,
+      "Chi2": 11.523785405449948
+    },
+    {
+      "From": 28,
+      "To": 3,
+      "Count": 32,
+      "Expected": 18.018452075858534,
+      "Chi2": 10.849083014016356
+    }
+  ],
+  "runs": [
+    {
+      "n": 30,
+      "observed_runs": 331,
+      "expected_runs": 350.41875961045616,
+      "z_score": -2.4576210445113045
+    },
+    {
+      "n": 33,
+      "observed_runs": 326,
+      "expected_runs": 311.37416709379806,
+      "z_score": 2.0842658177063003
+    },
+    {
+      "n": 6,
+      "observed_runs": 363,
+      "expected_runs": 347.2101486417222,
+      "z_score": 2.0168967805959452
+    },
+    {
+      "n": 41,
+      "observed_runs": 316,
+      "expected_runs": 331.0440799589954,
+      "z_score": -2.0159043609537197
+    },
+    {
+      "n": 47,
+      "observed_runs": 315,
+      "expected_runs": 329.41619682214247,
+      "z_score": -1.9413580691685268
+    },
+    {
+      "n": 28,
+      "observed_runs": 323,
+      "expected_runs": 337.5351101998975,
+      "z_score": -1.910079566969924
+    },
+    {
+      "n": 39,
+      "observed_runs": 331,
+      "expected_runs": 345.6027678113788,
+      "z_score": -1.873979251411487
+    },
+    {
+      "n": 25,
+      "observed_runs": 381,
+      "expected_runs": 366.3388006150692,
+      "z_score": 1.77454163812451
+    },
+    {
+      "n": 26,
+      "observed_runs": 381,
+      "expected_runs": 366.3388006150692,
+      "z_score": 1.77454163812451
+    },
+    {
+      "n": 29,
+      "observed_runs": 402,
+      "expected_runs": 386.72834443874933,
+      "z_score": 1.7505944916128906
+    },
+    {
+      "n": 14,
+      "observed_runs": 349,
+      "expected_runs": 363.1711942593542,
+      "z_score": -1.7302555536206563
+    },
+    {
+      "n": 2,
+      "observed_runs": 343,
+      "expected_runs": 331.0440799589954,
+      "z_score": 1.6020914150661476
+    },
+    {
+      "n": 5,
+      "observed_runs": 371,
+      "expected_runs": 358.40440799589953,
+      "z_score": 1.5584196106879384
+    },
+    {
+      "n": 27,
+      "observed_runs": 377,
+      "expected_runs": 364.75602255253716,
+      "z_score": 1.488426572330002
+    },
+    {
+      "n": 37,
+      "observed_runs": 385,
+      "expected_runs": 372.64941055868786,
+      "z_score": 1.4694560786153972
+    },
+    {
+      "n": 46,
+      "observed_runs": 308,
+      "expected_runs": 317.96360840594565,
+      "z_score": -1.3903070416511667
+    },
+    {
+      "n": 49,
+      "observed_runs": 341,
+      "expected_runs": 352.01998974884674,
+      "z_score": -1.3883090276649552
+    },
+    {
+      "n": 42,
+      "observed_runs": 405,
+      "expected_runs": 392.9323423885187,
+      "z_score": 1.3613943158164388
+    },
+    {
+      "n": 13,
+      "observed_runs": 353,
+      "expected_runs": 363.1711942593542,
+      "z_score": -1.2418688948946874
+    },
+    {
+      "n": 19,
+      "observed_runs": 397,
+      "expected_runs": 386.72834443874933,
+      "z_score": 1.1774429807659794
+    },
+    {
+      "n": 36,
+      "observed_runs": 327,
+      "expected_runs": 335.91542798564836,
+      "z_score": -1.1772635083495964
+    },
+    {
+      "n": 15,
+      "observed_runs": 349,
+      "expected_runs": 358.40440799589953,
+      "z_score": -1.1635827710955589
+    },
+    {
+      "n": 48,
+      "observed_runs": 337,
+      "expected_runs": 345.6027678113788,
+      "z_score": -1.1039967622214952
+    },
+    {
+      "n": 40,
+      "observed_runs": 315,
+      "expected_runs": 322.8841619682214,
+      "z_score": -1.083300386936986
+    },
+    {
+      "n": 8,
+      "observed_runs": 345,
+      "expected_runs": 337.5351101998975,
+      "z_score": 0.9809718179473184
+    },
+    {
+      "n": 45,
+      "observed_runs": 376,
+      "expected_runs": 367.91952844695027,
+      "z_score": 0.9738135299088232
+    },
+    {
+      "n": 24,
+      "observed_runs": 349,
+      "expected_runs": 356.81137878011276,
+      "z_score": -0.9708146410406083
+    },
+    {
+      "n": 11,
+      "observed_runs": 353,
+      "expected_runs": 345.6027678113788,
+      "z_score": 0.9492898756184824
+    },
+    {
+      "n": 20,
+      "observed_runs": 355,
+      "expected_runs": 361.58431573552025,
+      "z_score": -0.807465856804228
+    },
+    {
+      "n": 21,
+      "observed_runs": 371,
+      "expected_runs": 377.36084059456687,
+      "z_score": -0.7473174467744231
+    },
+    {
+      "n": 44,
+      "observed_runs": 399,
+      "expected_runs": 392.9323423885187,
+      "z_score": 0.6845135028302338
+    },
+    {
+      "n": 31,
+      "observed_runs": 341,
+      "expected_runs": 335.91542798564836,
+      "z_score": 0.671407037071868
+    },
+    {
+      "n": 23,
+      "observed_runs": 397,
+      "expected_runs": 391.3844182470528,
+      "z_score": 0.6360284436793628
+    },
+    {
+      "n": 50,
+      "observed_runs": 369,
+      "expected_runs": 374.2219374679651,
+      "z_score": -0.6186776231440876
+    },
+    {
+      "n": 35,
+      "observed_runs": 363,
+      "expected_runs": 367.91952844695027,
+      "z_score": -0.592874231529644
+    },
+    {
+      "n": 18,
+      "observed_runs": 317,
+      "expected_runs": 321.24602767811376,
+      "z_score": -0.5864020767716928
+    },
+    {
+      "n": 17,
+      "observed_runs": 387,
+      "expected_runs": 382.0538185545874,
+      "z_score": 0.5739468020317436
+    },
+    {
+      "n": 32,
+      "observed_runs": 330,
+      "expected_runs": 326.15427985648387,
+      "z_score": 0.5230875280890065
+    },
+    {
+      "n": 4,
+      "observed_runs": 355,
+      "expected_runs": 358.40440799589953,
+      "z_score": -0.42121848515460497
+    },
+    {
+      "n": 7,
+      "observed_runs": 357,
+      "expected_runs": 359.9953869810354,
+      "z_score": -0.3689666340148758
+    },
+    {
+      "n": 22,
+      "observed_runs": 285,
+      "expected_runs": 283.0030753459764,
+      "z_score": 0.31325392823005194
+    },
+    {
+      "n": 9,
+      "observed_runs": 335,
+      "expected_runs": 332.6699128651973,
+      "z_score": 0.31069845157227016
+    },
+    {
+      "n": 10,
+      "observed_runs": 381,
+      "expected_runs": 378.92721681189136,
+      "z_score": 0.24251485708216383
+    },
+    {
+      "n": 43,
+      "observed_runs": 323,
+      "expected_runs": 324.5202460276781,
+      "z_score": -0.2078269957414651
+    },
+    {
+      "n": 1,
+      "observed_runs": 335,
+      "expected_runs": 335.91542798564836,
+      "z_score": -0.12088033953733096
+    },
+    {
+      "n": 16,
+      "observed_runs": 348,
+      "expected_runs": 347.2101486417222,
+      "z_score": 0.10089066866514265
+    },
+    {
+      "n": 34,
+      "observed_runs": 353,
+      "expected_runs": 353.6191696565864,
+      "z_score": -0.07764933475496957
+    },
+    {
+      "n": 12,
+      "observed_runs": 351,
+      "expected_runs": 350.41875961045616,
+      "z_score": 0.07356126971640929
+    },
+    {
+      "n": 3,
+      "observed_runs": 342,
+      "expected_runs": 342.3818554587391,
+      "z_score": -0.049466694558977634
+    },
+    {
+      "n": 38,
+      "observed_runs": 355,
+      "expected_runs": 355.216299333675,
+      "z_score": -0.02700336262012769
+    }
+  ]
+}
